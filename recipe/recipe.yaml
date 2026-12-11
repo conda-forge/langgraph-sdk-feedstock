@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langgraph-sdk
-  version: "0.4.15"
+  version: "0.4.16"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/langgraph_sdk-${{ version }}.tar.gz
-  sha256: 70d1eca2785d04ef017761108d065083962c17ab6ed76c10fe6bbcddbf21a53d
+  sha256: badefdd0c5751c35ff75404ba212f458605078ebfc2b645b8a31ec238c634217
 
 build:
   number: 0
